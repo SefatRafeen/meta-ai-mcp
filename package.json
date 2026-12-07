@@ -1,0 +1,14 @@
+{
+  "name": "meta-ai-mcp",
+  "version": "1.0.0",
+  "description": "Remote MCP proxy for Meta AI (Meta Model API) — exposes chat tools over streamable HTTP for Wabi.",
+  "main": "server.js",
+  "type": "commonjs",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
